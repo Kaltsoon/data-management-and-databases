@@ -317,17 +317,15 @@ flowchart LR
 ## Boyce-Codd Normal Form (BCNF)
 
 - A relation is in the **Boyce-Codd Normal Form** (BCNF) if the following rules\* apply:
-  - Each determinant (left) is a candidate key
+  - Each functional dependency determinant (left) is a candidate key
   - All attribute values are atomic (single values)
-  - There is a determinant (left) for each attribute that is not contained in a candidate key
 - Let's consider the following relation:
 
 <pre>Teacher (<u>teacherno</u>, firstname, surname)</pre>
 
 - `teacherno → firstname, surname` is the only functional dependency in the relation
-- ✅ Each determinant is a candidate key
+- ✅ Each functional dependency determinant is a candidate key
 - ✅ All attribute values are atomic (single values)
-- ✅ There is a determinant for each attribute that is not contained in a candidate key
 - Thus, **the relation is in BCNF**
 
 <div class="footnote">
