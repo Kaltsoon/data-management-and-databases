@@ -295,7 +295,7 @@ flowchart TB
 
   ```sql
   INSERT INTO SalesEmployee (id, name, title, branch)
-  VALUES (80, 'Matti Meikäläinen', 'Salesperson', 'Helsinki')
+  VALUES (80, 'Matti Jokinen', 'Salesperson', 'Helsinki')
   ```
 
 <div class="m-t-2">
@@ -306,7 +306,7 @@ flowchart TB
 | 2   | Bob Johnson       | Salesperson       | San Francisco | 95000  |
 | 3   | Carol Evans       | Product Manager   | Austin        | 110000 |
 | 5   | Emma Brown        | Salesperson       | Chicago       | 88000  |
-| <span v-mark.circle.red>6</span>   | Matti Meikäläinen | Salesperson       | Helsinki      | NULL   |
+| <span v-mark.circle.red>6</span>   | Matti Jokinen | Salesperson       | Helsinki      | <span v-mark.circle.red>NULL</span>   |
 
 </div>
 
